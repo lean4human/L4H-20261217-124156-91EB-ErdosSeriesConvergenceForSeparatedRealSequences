@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-124156-91EB-ErdosSeriesConvergenceForSeparatedRealSequences",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "74f23b3d981b6070d1b23fdc42f87706d01f35a6b76b4c4895036d333b6a36a1",
+      "source": {
+        "revision": "cd4f72913ea8751217f8238c4895d210953cabcb",
+        "path": "README.md",
+        "sha256": "97b33bf4fd01c6343b7de431ca6201371c477358fdc3cadd2566c4af42c73b4e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Part I, item 25, condition (I.25.1) and convergence question (I.25.3), printed p. 235 (PDF p. 15).",
+        "prior_credit": "Paul Erdős posed the question in the cited 1961 paper. The contributors to mapice/erdos-143-candidate-disproof formalized a disproof of convergence. The repository README credits Mattia Apicella for the accompanying paper and records AI assistance."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $1<a_1<a_2<\\cdots$ be an infinite sequence of real numbers. Suppose that for every pair of distinct indices $i,j$ and every positive integer $k$,\n$$\n\\lvert k a_i-a_j\\rvert\\ge 1.\n$$\nMust the following series converge?\n$$\n\\sum_{i=1}^{\\infty}\\frac{1}{a_i\\log a_i}.\n$$",
+          "title": "Erdős’s series convergence question for real sequences with separated multiples",
+          "value": "The Lean proposition fixes the order and domains of the quantifiers in the original convergence question. A disproof supplies one infinite strictly increasing real sequence satisfying the separation condition for every positive integer multiplier, with a divergent reciprocal-logarithmic series."
+        },
+        "zh": {
+          "statement": "设 $1<a_1<a_2<\\cdots$ 是一个无限实数列。假设对任意两个不同的指标 $i,j$ 和任意正整数 $k$，都有\n$$\n\\lvert k a_i-a_j\\rvert\\ge 1.\n$$\n下面的级数是否必然收敛？\n$$\n\\sum_{i=1}^{\\infty}\\frac{1}{a_i\\log a_i}.\n$$",
+          "title": "埃尔德什关于倍数分离实数列的级数收敛问题",
+          "value": "Lean 命题明确了原收敛问题的量词顺序和取值范围。要否证该命题，只需给出一个无限严格递增的实数列，其分离条件对每个正整数乘数成立，而以数列项和其自然对数的乘积为分母的倒数级数发散。"
+        }
+      }
+    }
+  }
 }
